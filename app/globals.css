@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5F7FA;
+  --foreground: #171717;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  margin: 0;
+}
+
+/* Smooth RTL transition */
+html {
+  transition: direction 0.1s;
+}
+
+/* MUI inputs respect document direction */
+[dir="rtl"] .MuiInputBase-input {
+  text-align: right;
+}
+
+[dir="rtl"] .MuiFormHelperText-root {
+  text-align: right;
+}
